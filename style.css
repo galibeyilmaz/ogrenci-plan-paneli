@@ -1,0 +1,27 @@
+body {
+    background-color: #1e1e1e;
+    color: #f0f0f0;
+    font-family: Arial, sans-serif;
+    padding: 30px;
+}
+
+h1 {
+    color: #a78bfa;
+}
+
+h2 {
+    color: #60a5fa;
+    border-bottom: 1px solid #444;
+    padding-bottom: 5px;
+}
+
+p {
+    color: #d1d5db;
+}
+
+#panel {
+    background-color: #2d2d2d;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 600px;
+}
